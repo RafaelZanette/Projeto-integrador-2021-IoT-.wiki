@@ -1,7 +1,23 @@
 # Participantes
 
-Contamos com uma equipe de 5 integrantes para a realização do projeto.
-
+Contamos com uma equipe de 5 integrantes para a realização do projeto:
+<br><br><br>
+![](https://i.ibb.co/bFx29jc/Karin-Pronto.jpg)
+### Dados pessoais:
+**Nome:** Karin Angela Nogueira;<br>
+**Idade:** 20 anos;<br>
+**Cidade:** Leópolis;<br>
+**Estado:** Paraná;<br>
+**País:** Brasil;<br>
+**Linkedin:** Não possuí.
+### Formação acadêmica:
+* Ensino médio-Completo;
+* Big Data no Agronegócio-Cursando.
+### Línguas estrangeiras:
+* Inglês-Básico.
+### Competências:
+* Competência 1
+<br><br><br><br><br>
 ![](https://i.ibb.co/SvQ9Nwb/Mateus-Pronto.jpg)<br>
 ### Dados pessoais:
 **Nome:** Mateus Bonacina Zanguettin;<br>
@@ -10,17 +26,14 @@ Contamos com uma equipe de 5 integrantes para a realização do projeto.
 **Estado:** São Paulo;<br>
 **País:** Brasil;<br>
 **Linkedin:** [Mateus Bonacina](https://www.linkedin.com/in/mateus-bonacina-a265b6204/).
-<br><br>
 ### Formação acadêmica:
 * Ensino médio-Completo;
-* Big Data no Agronegócio-Incompleto.
-<br><br>
+* Big Data no Agronegócio-Cursando.
 ### Línguas estrangeiras:
 * Inglês-Básico.
-<br><br>
 ### Competências:
 * Competência 1
 
 ***
 
-Clique 
+Clique [aqui](https://github.com/RafaelZanette/Projeto-integrador-2021-IoT-/wiki) para voltar para a Home da Wiki.
