@@ -11,7 +11,7 @@ Contamos com uma equipe de 5 integrantes para a realização do projeto:
 **País:** Brasil;<br>
 **Linkedin:** Não possuí.
 ### Formação acadêmica:
-* Ensino médio-Completo;
+* Ensino Médio-Completo;
 * Big Data no Agronegócio-Cursando.
 ### Línguas estrangeiras:
 * Inglês-Básico.
@@ -33,7 +33,7 @@ Contamos com uma equipe de 5 integrantes para a realização do projeto:
 **País:** Brasil;<br>
 **Linkedin:** Não possuí.
 ### Formação acadêmica:
-* Ensino médio/técnico-Completo;
+* Ensino Médio/técnico-Completo;
 * Big Data no Agronegócio-Cursando.
 ### Línguas estrangeiras:
 * Inglês-Básico.
@@ -55,7 +55,7 @@ Contamos com uma equipe de 5 integrantes para a realização do projeto:
 **País:** Brasil;<br>
 **Linkedin:** [Mateus Bonacina](https://www.linkedin.com/in/mateus-bonacina-a265b6204/).
 ### Formação acadêmica:
-* Ensino médio-Completo;
+* Ensino Médio-Completo;
 * Big Data no Agronegócio-Cursando.
 ### Línguas estrangeiras:
 * Inglês-Básico.
@@ -67,6 +67,30 @@ Contamos com uma equipe de 5 integrantes para a realização do projeto:
 * GitHub - Médio;
 * Visual Studio Code - Médio;
 * Eletroeletrônica - Baixo.
+<br><br><br><br><br>
+![](https://i.ibb.co/dpSWhMF/Ricardo-Nova.jpg)<br>
+### Dados pessoais:
+**Nome:** Ricardo Silva dos Santos;<br>
+**Idade:** 37 anos;<br>
+**Cidade:** São Carlos;<br>
+**Estado:** São Paulo;<br>
+**País:** Brasil;<br>
+**Linkedin:** Não possuí.
+### Formação acadêmica:
+* Ensino Médio-Completo;
+* Técnico em Informática-Completo;
+* Técnico em Mecatrônica-Completo;
+* Big Data no Agronegócio-Cursando.
+### Línguas estrangeiras:
+* Inglês-Básico.
+### Competências:
+* Pacote Office - Médio;
+* Python - Médio;
+* Photoshop - Médio;
+* Sony Vegas - Baixo;
+* GitHub - Médio;
+* Visual Studio Code - Médio;
+* Eletroeletrônica - Médio.
 
 ***
 
