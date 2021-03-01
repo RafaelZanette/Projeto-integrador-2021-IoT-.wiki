@@ -2,7 +2,7 @@
 
 Documentos utilizados ao decorrer do projeto:
 
-[Documentos]
+[Escopo](https://docs.google.com/spreadsheets/d/1Qk6-w6O2h3AuGtJlLWNQ2vCdBH8wmqWLdyQ_b4kDd5s/edit?usp=sharing): Escopo do projeto.
 
 ***
 
