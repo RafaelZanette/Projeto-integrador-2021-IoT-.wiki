@@ -1,4 +1,4 @@
-# Bem vindo à Wiki do [nome do projeto]!
+# Bem vindo à Wiki da Trap Boar!
 
 **Objetivo do projeto:** Projeto busca desenvolver soluções para o manejo de javalis no Brasil com o uso de tecnologia.
 
