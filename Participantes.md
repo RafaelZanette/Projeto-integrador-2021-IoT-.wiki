@@ -91,6 +91,31 @@ Contamos com uma equipe de 5 integrantes para a realização do projeto:
 * GitHub - Médio;
 * Visual Studio Code - Médio;
 * Eletroeletrônica - Médio.
+<br><br><br><br><br>
+![](https://i.ibb.co/nP57CmD/rafael-zanette-pronto.jpg)<br>
+### Dados pessoais:
+**Nome:** Rafael José Zanette;<br>
+**Idade:** 29 anos;<br>
+**Cidade:** São Carlos;<br>
+**Estado:** São Paulo;<br>
+**País:** Brasil;<br>
+**Linkedin:** Não possuí.
+### Formação acadêmica:
+* Ensino Médio-Completo;
+* Comércio Exterior e Negócios Internacionais-Completo;
+* Administração-Completo;
+* Big Data no Agronegócio-Cursando.
+### Línguas estrangeiras:
+* Inglês-Intermediário.
+* Espanhol-Básico
+### Competências:
+* Pacote Office - Médio;
+* Python - Médio;
+* Photoshop - Médio;
+* Sony Vegas - Baixo;
+* GitHub - Médio;
+* Visual Studio Code - Médio;
+* Eletroeletrônica - Médio.
 
 ***
 
