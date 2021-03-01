@@ -7,7 +7,7 @@
 ***
 
 ## Tópicos:
-* Documentação
+* [Documentação](https://github.com/RafaelZanette/Projeto-integrador-2021-IoT-/wiki/Documenta%C3%A7%C3%A3o)
 
 * [Participantes](https://github.com/RafaelZanette/Projeto-integrador-2021-IoT-/wiki/Participantes)
 
