@@ -102,8 +102,8 @@ Contamos com uma equipe de 5 integrantes para a realização do projeto:
 **Linkedin:** Não possuí.
 ### Formação acadêmica:
 * Ensino Médio-Completo;
-* Comércio Exterior e Negócios Internacionais-Completo;
-* Administração-Completo;
+* Pós-graduação em Comércio Exterior e Negócios Internacionais-Completo;
+* Graduação em Administração-Completo;
 * Big Data no Agronegócio-Cursando.
 ### Línguas estrangeiras:
 * Inglês-Intermediário.
@@ -111,11 +111,11 @@ Contamos com uma equipe de 5 integrantes para a realização do projeto:
 ### Competências:
 * Pacote Office - Médio;
 * Python - Médio;
-* Photoshop - Médio;
+* Photoshop - Baixo;
 * Sony Vegas - Baixo;
 * GitHub - Médio;
 * Visual Studio Code - Médio;
-* Eletroeletrônica - Médio.
+* Eletroeletrônica - Baixo.
 
 ***
 
