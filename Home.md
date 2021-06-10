@@ -11,4 +11,4 @@
 
 * [Participantes](https://github.com/RafaelZanette/Projeto-integrador-2021-IoT-/wiki/Participantes)
 
-* Ferramentas
+* [Materiais e métodos](https://github.com/RafaelZanette/Projeto-integrador-2021-IoT-/wiki/Materiais-e-m%C3%A9todos)
