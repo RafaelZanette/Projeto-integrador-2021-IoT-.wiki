@@ -98,4 +98,4 @@ Contamos com uma equipe de 4 integrantes para a realização do projeto:
 
 ***
 
-Clique [aqui](https://github.com/MateusBonacinaZ/HappyFlowers/wiki) para voltar para a Home da Wiki.
+Clique [aqui](https://github.com/RafaelZanette/Projeto-integrador-2021-IoT-/wiki) para voltar para a Home da Wiki.
